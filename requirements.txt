@@ -1,0 +1,14 @@
+torch>=2.1
+transformers>=4.46
+datasets>=2.19
+accelerate
+scikit-learn
+scipy
+numpy
+pandas
+pyarrow
+matplotlib
+# opcionais
+lime
+gradio
+wordcloud

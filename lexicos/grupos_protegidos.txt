@@ -1,0 +1,29 @@
+# Léxico de referência a grupos protegidos usado pela regra R1 da V4.
+# Uma expressão regular por linha (casamento sem distinção de maiúsculas e com
+# fronteira de palavra). '#' inicia comentário. Grupos seguem a definição do
+# cap. 2 (raça/etnia, gênero, orientação sexual/identidade de gênero,
+# religião e origem). Inclui termos neutros de identidade e termos
+# pejorativos conhecidos, porque o discurso de ódio costuma usar os segundos.
+# O léxico é deliberadamente curto e pode ser ampliado; toda alteração muda a
+# V4 e deve ser registrada no texto.
+
+# ---------- raça / etnia (pt)
+negr[oa]s?|pret[oa]s?|macac[oa]s?|crioul[oa]s?|mulat[oa]s?|pardos?|pardas?
+branquel[oa]s?|índi[oa]s?|indígenas?|japas?|chin[êe]s(es|as?)?|asiátic[oa]s?
+judeus?|judias?|ciganos?|ciganas?|racistas?|raça|raças|escravos?|senzala
+# ---------- raça / etnia (en)
+blacks?|nigg\w*|n1gg\w*|negro(es)?|monkeys?|jews?|jewish|gypsy|gypsies|asians?|chinks?|spics?|beaners?|whites?|race
+
+# ---------- gênero (pt/en)
+mulher(es)?|mulherzinha|menina(s)?|garota(s)?|feminista(s)?|feminazis?|vadias?|putas?|piranhas?|vagabundas?
+fogão|cozinha|louça|women|woman|girls?|females?|bitch(es)?|whores?|sluts?|feminists?|kitchen|sandwich
+# ---------- orientação sexual / identidade de gênero (pt/en)
+gays?|viad[oa]s?|viadinh[oa]s?|bich(a|inha)s?|boiol[ae]s?|sapat(ão|ona|onas|oes|ões)|lésbicas?|traveco|travecos|travestis?|trans|lgbt\w*|homossexua(l|is)|bixa|bixinha
+fags?|faggots?|f4gg\w*|dykes?|trannys?|trannies|homos?|queers?|lesbians?|lgbtq?\w*|gay(s)?
+# ---------- religião (pt/en)
+crente(s)?|evangélic[oa]s?|macumbeir[oa]s?|católic[oa]s?|muçulman[oa]s?|islâmic[oa]s?|umbanda|candomblé|ateus?|macumba
+muslims?|islam\w*|christians?|catholics?|hindus?|atheists?|religion
+
+# ---------- origem / regionalismo / nacionalidade (pt/en)
+nordestin[oa]s?|baian[oa]s?|paraíbas?|paraiba|cabeça chata|favelad[oa]s?|venezuelan[oa]s?|haitian[oa]s?|bolivian[oa]s?|argentin[oa]s?|gringos?|refugiad[oa]s?|imigrantes?|estrangeir[oa]s?
+brazilians?|br(s)?|russians?|mexicans?|immigrants?|refugees?|arabs?|indians?|third world|terrorists?

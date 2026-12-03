@@ -1,0 +1,37 @@
+# segredos e configurações locais
+.env
+.env.*
+*.key
+*.pem
+.huggingface/
+token*.txt
+
+# dados (as bases não são redistribuídas)
+Datasets/
+dados_brutos/
+dados_processados/
+experimento/
+experimento_teste/
+*.parquet
+*.npz
+*.zip
+
+# modelos e checkpoints
+modelo_*/
+ckpt*/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+
+# Python e Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# sistema
+.DS_Store
+Thumbs.db
+desktop.ini
