@@ -1,16 +1,15 @@
-"""Nuvens de palavras por idioma e classe (figura do Capítulo 4).
-Uso: python extras/nuvens_palavras.py [freq_termos_por_classe.csv] [saida.pdf]
+"""Nuvens de palavras por idioma e classe (figura da monografia).
+O arquivo de entrada é gerado por contar_termos_colab.py a partir da base unificada.
+Uso: python extras/nuvens_palavras.py freq_termos_por_classe.csv [saida.pdf]
 """
 import re
 import sys
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
 from wordcloud import WordCloud
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
-PASTA = Path(__file__).resolve().parent
-ENTRADA = sys.argv[1] if len(sys.argv) > 1 else PASTA / 'freq_termos_por_classe.csv'
+ENTRADA = sys.argv[1]
 SAIDA = sys.argv[2] if len(sys.argv) > 2 else 'nuvens_palavras.pdf'
 d = pd.read_csv(ENTRADA)
 SW = set("""que não com pra uma mais mas por tem para isso meu ser como vai esse muito minha ele essa foi dia quem gente ter quando tudo nada sou dos você ela vou nem mesmo sem bem está fazer agora são ainda aqui ver hoje seu todo sua até das nos nas pelo pela ele eles elas isso aquilo era foram tá ta vc vcs né pois também tambem desse dessa nessa nesse aos num numa lá ali sim fala falar falando cara coisa vez porque pq the and for this that not are have can all what why him was get there with now its how your will one like got here they you but from more take off with dont too his her she has had been were who just out about our their them then than when which would could should into over also some any very only even still much many most such these those user mention https http url www com rt""".split())

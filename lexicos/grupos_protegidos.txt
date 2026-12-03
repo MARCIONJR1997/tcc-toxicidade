@@ -1,11 +1,11 @@
 # Léxico de referência a grupos protegidos usado pela regra R1 da V4.
 # Uma expressão regular por linha (casamento sem distinção de maiúsculas e com
-# fronteira de palavra). '#' inicia comentário. Grupos seguem a definição do
-# cap. 2 (raça/etnia, gênero, orientação sexual/identidade de gênero,
+# fronteira de palavra). '#' inicia comentário. Grupos seguem a definição da
+# monografia (raça/etnia, gênero, orientação sexual/identidade de gênero,
 # religião e origem). Inclui termos neutros de identidade e termos
 # pejorativos conhecidos, porque o discurso de ódio costuma usar os segundos.
-# O léxico é deliberadamente curto e pode ser ampliado; toda alteração muda a
-# V4 e deve ser registrada no texto.
+# O léxico é deliberadamente curto e pode ser ampliado ou trocado por outro
+# (por exemplo, para outro idioma); toda alteração muda o resultado da V4.
 
 # ---------- raça / etnia (pt)
 negr[oa]s?|pret[oa]s?|macac[oa]s?|crioul[oa]s?|mulat[oa]s?|pardos?|pardas?

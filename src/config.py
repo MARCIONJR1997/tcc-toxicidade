@@ -63,7 +63,7 @@ class Config:
     max_neutros_por_base: Optional[int] = None
 
     # HLPHSD só anota ódio/não-ódio; "não-ódio" pode conter ofensa. Com True, os
-    # não-ódio entram como neutro (ruído assumido, ver ameaças à validade).
+    # não-ódio entram como neutro (o que introduz algum ruído de rótulo).
     hlphsd_manter_nao_odio: bool = True
 
     # protocolo
